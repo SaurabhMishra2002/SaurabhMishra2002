@@ -1,3 +1,13 @@
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Saurabh%20Mishra&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20DevOps%20Enthusiast&descAlignY=58&descSize=18"
+    width="100%"
+    alt="Saurabh Mishra - Java Backend Developer and DevOps Enthusiast"
+  />
+</p>
+
+
 # 👋 Hey, I'm Saurabh Mishra
 
 ### ☕ Java Backend Developer | ☁️ DevOps Enthusiast
