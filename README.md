@@ -1,16 +1,90 @@
-## Hi there 👋
+# 👋 Hey, I'm Saurabh Mishra
 
-<!--
-**SaurabhMishra2002/SaurabhMishra2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ☕ Java Backend Developer | ☁️ DevOps Enthusiast
 
-Here are some ideas to get you started:
+I build backend applications, explore distributed systems, and work towards developing reliable, scalable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Development-6DB33F?style=for-the-badge&logo=springboot" />
+  <img src="https://img.shields.io/badge/DevOps-Learning-blue?style=for-the-badge&logo=docker" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 💻 Focused on Java Backend Development.
+- 🔨 Building **POMS – Partner & Order Management System**.
+- 🌱 Learning Microservices, Kafka and AWS.
+- 🐳 Exploring Docker, Kubernetes and CI/CD.
+- 🧠 Interested in System Design and backend engineering.
+- 🎯 My goal is to build production-ready applications.
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql" />
+</p>
+
+### DevOps & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,terraform" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" />
+</p>
+
+---
+
+## 🔥 Featured Project
+
+### 📦 POMS — Partner & Order Management System
+
+A Java Spring Boot backend application focused on partner and order management.
+
+**Implemented features:**
+- REST API development
+- Spring Boot and dependency injection
+- Spring Data JPA and Hibernate
+- DTO-based request and response handling
+- Pagination, sorting and filtering
+- Entity relationships
+- Global exception handling
+- Database query optimization
+
+**Repository:** Coming soon
+
+---
+
+## 📚 Currently Exploring
+
+- Advanced Spring Boot
+- Microservices Architecture
+- Apache Kafka
+- Docker & Kubernetes
+- AWS Cloud Infrastructure
+- Terraform & CI/CD
+- System Design
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SaurabhMishra2002&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaurabhMishra2002&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
+
+<p align="center">
+  <i>"Consistency turns knowledge into engineering skills."</i>
+</p>
+
+<p
